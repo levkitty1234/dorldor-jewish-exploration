@@ -438,6 +438,58 @@
   font-size: 14px;
 }
 
+.glossary-section {
+  padding: 20px 0 96px;
+  scroll-margin-top: 28px;
+}
+
+.glossary-intro {
+  max-width: 360px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.glossary-group + .glossary-group {
+  margin-top: 42px;
+}
+
+.glossary-group h3 {
+  margin: 0 0 16px;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.glossary-card {
+  min-height: 250px;
+}
+
+.glossary-time {
+  margin-top: auto;
+  padding-top: 12px;
+  color: #806b49;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.term-detail {
+  max-width: 640px;
+  padding: 30px;
+  border: 1px solid #e4dccb;
+  background: #f1eee5;
+}
+
+.term-detail h2 {
+  margin: 12px 0 0;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 400;
+}
+
 .approach-section {
   position: relative;
   display: grid;
@@ -824,6 +876,10 @@
     padding: 62px 0;
   }
 
+  .glossary-section {
+    padding-bottom: 62px;
+  }
+
   .section-heading {
     align-items: flex-start;
     flex-direction: column;
@@ -858,6 +914,14 @@
 
   .card-summary {
     font-size: 11px;
+  }
+
+  .glossary-intro {
+    max-width: 100%;
+  }
+
+  .glossary-card {
+    min-height: 230px;
   }
 
   .approach-section {
@@ -897,6 +961,10 @@
 
   .topic-page {
     padding-top: 20px;
+  }
+
+  .term-detail {
+    padding: 23px;
   }
 
   .topic-heading {

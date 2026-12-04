@@ -183,7 +183,7 @@ function App() {
             ד
           </span>
           <span>
-            <span className="brand-name">Dor L’Dor</span>
+            <span className="brand-name">Dor L'Dor</span>
             <span className="brand-hebrew" lang="he" dir="rtl">
               דור לדור
             </span>
@@ -404,7 +404,7 @@ function App() {
       <footer className="site-footer" id="sources">
         <div>
           <a className="footer-brand" href="#top" onClick={showHome}>
-            Dor L’Dor <span lang="he" dir="rtl">דור לדור</span>
+            Dor L'Dor <span lang="he" dir="rtl">דור לדור</span>
           </a>
           <p>Discover Judaism. Understand Judaism. Become Jewish.</p>
         </div>

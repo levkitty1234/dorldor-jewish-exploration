@@ -1,4 +1,4 @@
-# Dor L’Dor
+# Dor L'Dor
 
 An educational website introducing Jewish lifecycle moments, Hebrew terms, and
 the diversity of Jewish practice.
